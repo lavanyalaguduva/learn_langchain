@@ -1,0 +1,23 @@
+[project]
+name = "learn-langchaine"
+version = "0.1.0"
+description = "AI Engineer's Guide to LangChain. Full course on LangChain with OpenAI."
+authors = [
+    {name = "lavanya.laguduva",email = "Lavanya.Laguduva.Ext@genomicsengland.co.uk"}
+]
+requires-python = ">=3.12.7,<4.0"
+dependencies = [
+    "ipykernel>=6.29.5",
+    "langchain-core>=0.3.15",
+    "langchain-openai>=0.2.5",
+    "langsmith>=0.1.139",
+    "langchain-community>=0.3.5",
+    "langchain>=1.0.0a2,<2.0.0",
+    "docarray>=0.40.0",
+    "fastapi>=0.115.8",
+    "uvicorn>=0.34.0",
+    "google-search-results>=2.4.2",
+    "python-dotenv>=1.1.1",
+    "scikit-image>=0.25.2",
+    "matplotlib>=3.10.6",
+]
